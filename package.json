@@ -5,10 +5,10 @@
   "homepage": "https://susmetrix.com/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/quotbkwqyn/susmetrix.git"
+    "url": "git+https://github.com/freidaaltenwmerrillgr/susmetrix.git"
   },
   "bugs": {
-    "url": "https://github.com/quotbkwqyn/susmetrix/issues"
+    "url": "https://github.com/freidaaltenwmerrillgr/susmetrix/issues"
   },
   "license": "MIT",
   "type": "module",
