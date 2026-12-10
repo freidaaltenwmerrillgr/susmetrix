@@ -2,9 +2,9 @@
 
 - **Last Updated**: 2026-12-10
 - **Local Repo**: `C:/Users/peter/.gemini/antigravity/scratch/susmetrix-pkg`
-- **GitHub Repo**: `https://github.com/quotbkwqyn/susmetrix` (pushed `0381659` + Release `v1.0.0`, **WARNING: GitHub account `quotbkwqyn` is publicly shadowbanned / flagged — anonymous HTTP & GitHub REST API return `404 Not Found` despite `visibility: public`**, so Googlebot cannot see it until account is reinstated or switched to a clean GitHub account!)
-- **GitHub Profile README**: `https://github.com/quotbkwqyn` (`quotbkwqyn/quotbkwqyn`, pushed `c08d238`, same shadowban `404` for anonymous visitors)
-- **npm Package**: `susmetrix@1.0.0` (package name available; CLI logged in as `asseicylxvs`, `two-factor auth: disabled` caused `E403` on `npm publish`, awaiting 2FA / Granular Token enable)
+- **GitHub Repo**: `https://github.com/freidaaltenwmerrillgr/susmetrix` (**LIVE & VERIFIED anonymous HTTP 200**, commit `3856d3b`, Release `v1.0.0`, 8 topics, homepage -> `https://susmetrix.com/`)
+- **GitHub Profile README**: `https://github.com/freidaaltenwmerrillgr` (`freidaaltenwmerrillgr/freidaaltenwmerrillgr`, **LIVE & VERIFIED anonymous HTTP 200**, commit `1ecf696`)
+- **npm Package**: `susmetrix@1.0.0` (package name available; CLI logged in as `asseicylxvs`, `two-factor auth: auth-and-writes` enabled, ready for final `npm publish --access public` with 6-digit OTP or Bypass-2FA Granular Token)
 - **Homepage / Companion Web App**: `https://susmetrix.com/` (embed widget `https://susmetrix.com/embed/`)
 - **Build & Tests**: Dual ESM (`dist/esm/index.js` + `index.d.ts`) & CommonJS (`dist/cjs/index.cjs`), zero runtime dependencies, 7/7 automated tests PASS (`npm test`).
 
