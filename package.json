@@ -1,0 +1,53 @@
+{
+  "name": "susmetrix",
+  "version": "1.0.0",
+  "description": "Zero-dependency System Usability Scale (SUS) calculator with Sauro-Lewis grades, Usability/Learnability subscores, exact Student-t 95% confidence intervals, and Welch's t-test.",
+  "homepage": "https://susmetrix.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quotbkwqyn/susmetrix.git"
+  },
+  "bugs": {
+    "url": "https://github.com/quotbkwqyn/susmetrix/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/cjs/index.cjs",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/esm/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "sus",
+    "system-usability-scale",
+    "usability",
+    "ux-research",
+    "ux",
+    "hci",
+    "sauro-lewis",
+    "john-brooke",
+    "welch-t-test",
+    "confidence-interval"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node test/sus.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
