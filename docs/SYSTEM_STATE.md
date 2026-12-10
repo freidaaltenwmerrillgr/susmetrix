@@ -2,9 +2,9 @@
 
 - **Last Updated**: 2026-12-10
 - **Local Repo**: `C:/Users/peter/.gemini/antigravity/scratch/susmetrix-pkg`
-- **GitHub Repo**: `https://github.com/freidaaltenwmerrillgr/susmetrix` (**LIVE & VERIFIED anonymous HTTP 200**, commit `3856d3b`, Release `v1.0.0`, 8 topics, homepage -> `https://susmetrix.com/`)
+- **GitHub Repo**: `https://github.com/freidaaltenwmerrillgr/susmetrix` (**LIVE & VERIFIED anonymous HTTP 200**, commit `ae966a2`, Release `v1.0.0`, 8 topics, homepage -> `https://susmetrix.com/`)
 - **GitHub Profile README**: `https://github.com/freidaaltenwmerrillgr` (`freidaaltenwmerrillgr/freidaaltenwmerrillgr`, **LIVE & VERIFIED anonymous HTTP 200**, commit `1ecf696`)
-- **npm Package**: `susmetrix@1.0.0` (package name available; CLI logged in as `asseicylxvs`, `two-factor auth: auth-and-writes` enabled, ready for final `npm publish --access public` with 6-digit OTP or Bypass-2FA Granular Token)
+- **npm Package**: `susmetrix` (**REGISTERED & STAGED on `registry.npmjs.org` under `asseicylxvs` at `2026-12-10T09:50:52Z`**; registry currently holds `0.0.0-stage` temporary placeholder while `1.0.0` is in npm Staged Packages / review)
 - **Homepage / Companion Web App**: `https://susmetrix.com/` (embed widget `https://susmetrix.com/embed/`)
 - **Build & Tests**: Dual ESM (`dist/esm/index.js` + `index.d.ts`) & CommonJS (`dist/cjs/index.cjs`), zero runtime dependencies, 7/7 automated tests PASS (`npm test`).
 
